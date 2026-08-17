@@ -1,0 +1,12 @@
+{
+  "name": "AniMolly — Anime / Visual Discovery",
+  "short_name": "AniMolly",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#090908",
+  "theme_color": "#090908",
+  "description": "An editorial anime discovery archive with trailers, moods, music and personal lists.",
+  "icons": [
+    {"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
